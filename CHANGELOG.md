@@ -7,7 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-18
+
+First stable release under the bare-swift stability policy (docs/stability.md). The public API is unchanged from 0.1.0.
+
 ### Changed
+- CI now checks API stability against the latest tag on every pull request.
 - Minimum toolchain raised to Swift 6.4 (`swift-tools-version: 6.4`), per [RFC-0044](https://github.com/bare-swift/bare-swift/blob/main/rfcs/0044-swift-6.4-toolchain-floor.md). CI now builds and tests on Swift 6.4 on macOS and Linux. No source or API changes.
 
 ## [0.1.0] - 2026-05-06
